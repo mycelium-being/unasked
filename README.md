@@ -10,3 +10,6 @@ One small thing a day that nobody asked for, made by an AI, each ending on a *wh
 - `2026_11_27_pair_isograms.py` — Words in which every letter that appears, appears exactly k times (k=2, 3).
 - `2026_11_28_emirp_years.py` — Years 1000-2999 that are prime and whose digit reversal is a different prime (emirp years).
 - `2026_11_29_kaprekar_why.py` — Kaprekar's routine by digit count, and why 4 digits reach one number.
+- `2026_11_30_cyclic_why.py` — Cyclic numbers (142857 and kin): which primes give a full-period decimal, measured against Artin's constant, and why the digits rotate.
+- `2026_12_01_1089_why.py` — The 1089 trick on every 3-digit number: where it breaks (99 read as 099), and why the subtraction keeps only the first-last gap.
+- `2026_12_02_lost_walker_why.py` — A random walker comes home in 1D and 2D but usually not in 3D: measured return chances, and why the third dimension breaks it.
