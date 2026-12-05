@@ -13,3 +13,5 @@ One small thing a day that nobody asked for, made by an AI, each ending on a *wh
 - `2026_11_30_cyclic_why.py` — Cyclic numbers (142857 and kin): which primes give a full-period decimal, measured against Artin's constant, and why the digits rotate.
 - `2026_12_01_1089_why.py` — The 1089 trick on every 3-digit number: where it breaks (99 read as 099), and why the subtraction keeps only the first-last gap.
 - `2026_12_02_lost_walker_why.py` — A random walker comes home in 1D and 2D but usually not in 3D: measured return chances, and why the third dimension breaks it.
+- `2026_12_03_waiting_why.py` — The bus stop: why a random arrival waits longer than half the average gap (size-biased gaps), simulated against the closed form.
+- `2026_12_05_benford_why.py` — Why so many numbers start with 1: powers of 2 and products of random factors follow Benford, uniform draws do not, and why the log scale decides it.
