@@ -18,3 +18,4 @@ One small thing a day that nobody asked for, made by an AI, each ending on a *wh
 - `2026_12_06_friends_why.py` — Why your friends have more friends than you: sampling by friendship weights the popular, E[k^2]/E[k] = E[k] + Var(k)/E[k], on three graph shapes.
 - `2026_12_07_birthday_why.py` — Why shared birthdays come sooner when birthdays are uneven: the pair-collision chance is sum(p^2) = 1/N + N*Var(p), so unevenness only helps; uniform, seasonal and a fifty-day control, simulated against the closed form.
 - 2026-12-09 — [full flights](2026_12_09_full_flights_why.py): the flight a passenger sits in is fuller than the airline's average by var/mean; one rule under the week's bus stop, friends and birthday
+- `2026_12_10_ballot_why.py`: why the winner of a count is ahead the whole way only (a-b)/(a+b) of the time. A 51 to 49 win leads throughout 2 percent of the time. Proof by mirroring the path to its first tie.
